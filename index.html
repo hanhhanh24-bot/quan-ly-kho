@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Quản lý kho – Đăng Khoa Sport</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..750&display=swap">
 <style>
 :root{color-scheme:light;--navy:#123047;--bg:#F4F7FA;--ink:#14212b;--ink2:#4a5b69;--line:#dde5ec;--blue:#1D4ED8;--bluebg:#DBEAFE;--teal:#0F766E;--tealbg:#CCFBF1;--pur:#6D28D9;--purbg:#EDE9FE;--wbg:#FEF3C7;--wt:#92400E;--cbg:#FEE2E2;--ct:#991B1B;--gbg:#DCFCE7;--gt:#166534;--green:#15803d;--f:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box}
 *{box-sizing:border-box}html,body{background:var(--bg)}
@@ -189,6 +189,117 @@ tbody tr.cl:hover,tfoot td,tr.det td,.prev,.btn:hover{background:#f7f1e9}
 .mact{position:sticky;bottom:0;padding:8px 0;background:white;z-index:2}
 @media(max-width:860px){.app{grid-template-columns:1fr;gap:12px}.nav{display:flex;flex-wrap:wrap}.nav select{width:auto;max-width:100%}}
 @media(max-width:590px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.kpi{padding:10px}.kpi .v{font-size:17px}.head .actions{width:100%}.head .actions .btn{flex:1 1 auto}.nav a{padding:6px}.btn{min-height:40px}}
+</style><style>:root{--bg:#f4f6f4;--ink:#202b26;--ink2:#52625b;--line:#dce4de;--navy:#253d33;--blue:#235e48;--bluebg:#e7f2ea;--teal:#315a4a;--pur:#52695c;--f:"Be Vietnam Pro",system-ui,sans-serif}
+body{font:14px/1.55 var(--f);padding-inline:clamp(12px,3vw,36px)}
+.app{max-width:1220px;display:block;padding-top:16px}
+.rail{position:static;max-height:none;overflow:visible;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;margin-bottom:16px}
+.brand{display:block;padding:0;font-size:15px;color:var(--ink)}.brand span{color:var(--ink2);font-size:10px}
+.nav{display:flex;flex-wrap:wrap;align-items:center;overflow:visible;gap:6px}
+.nav a,.nav a.on{color:var(--blue);padding:6px 8px}.nav a.on,.nav a:hover{background:var(--bluebg)}
+.rail #who{margin:0 0 0 auto;color:var(--ink2);border:0}
+.main{gap:14px}.head{padding:4px 0 7px;background:transparent;border:0;box-shadow:none}
+.head h1{font-size:clamp(25px,4vw,34px);letter-spacing:-.035em}.meta{font-size:12px}
+.head .actions .btn{min-height:40px;flex:none;padding:8px 13px;font-size:13px}
+.btn,.nav select{border-color:var(--line);border-radius:8px}.btn.sell{background:var(--blue);border-color:var(--blue)}
+.btn.in,.btn.cnt{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.danger{background:var(--ct);color:#fff}
+.card,.gcard{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:none}
+.ch,.gh{background:#fff;border-bottom:1px solid var(--line);padding:11px 15px}.ch h2,.gh h2{color:var(--ink);font-size:15px;border:0;padding:0}
+.dashboard-metrics th,.dashboard-metrics td{padding:8px 14px;color:var(--ink);border-bottom:1px solid #edf1ee;font-variant-numeric:tabular-nums}
+.dashboard-metrics thead th{background:#ecf2ed;font-size:12px}.dashboard-metrics tbody th{background:transparent;white-space:normal;font-size:13px;font-weight:500}
+.dashboard-metrics tbody td{font-size:15px;font-weight:650}.dashboard-metrics .key-metric{background:#f0f7f1}.dashboard-metrics .key-metric td{color:var(--blue);font-weight:750}
+.dashboard-foot{color:var(--ink2);font-size:12px;padding:8px 14px}
+.dashboard-tabs,.dashboard-scopes{display:flex;gap:6px;overflow:auto;padding:3px 1px 9px}
+.dashboard-tabs button{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;padding:8px 12px;font:600 13px var(--f);white-space:nowrap;cursor:pointer}
+.dashboard-tabs button[aria-pressed=true],.dashboard-scopes button[aria-pressed=true]{background:var(--bluebg);border-color:#a9c3b2;color:var(--blue)}
+.dashboard-panel{display:grid;gap:10px}.dashboard-panel[hidden],[data-scope-panel][hidden]{display:none}
+.dashboard-stock-info{display:flex;gap:20px;flex-wrap:wrap;padding:8px 12px;border:1px solid var(--line);background:#fff;border-radius:10px}
+.dashboard-stock-info div{display:flex;align-items:baseline;gap:7px}.dashboard-stock-info strong{font-size:17px;color:var(--blue)}.dashboard-stock-info small{color:var(--ink2)}
+.alerts{gap:6px}.al{flex:0 1 auto;max-width:none;flex-direction:row;gap:6px;align-items:center;padding:5px 10px;border-radius:7px}.al b{font-size:14px}.al small{display:none}
+.al.low{background:#fff3d5;color:#75410a;border-color:#f3dcab}.al.out{background:#ffebea;color:#982e2e;border-color:#f7ceca}.al.on{border-color:currentColor}
+.plain th,.gx th,.plain th.c1h,.plain th.c2h,.gx th.c1h,.gx th.c2h{background:#edf3ef;color:var(--navy)}
+.panel,.authbox{background:#fff;border-color:var(--line)}.bar{background:var(--blue)}
+@media(max-width:650px){.rail #who{margin:0}.head .actions{justify-content:flex-start}.dashboard-metrics th,.dashboard-metrics td{padding:7px}.dashboard-metrics tbody td{font-size:13px}.dashboard-metrics thead th{white-space:normal}.dashboard-stock-info{gap:8px}}
+</style><style>.account-menu summary{color:var(--ink);background:#fff}.account-menu .mnb{min-width:172px;color:var(--ink)}.account-menu p{font-size:12px;color:var(--ink2);padding:5px 10px}.rail{box-shadow:none}.brand{white-space:nowrap}</style><style id="modern-theme">
+:root {
+  --f: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bg: #f3f5fa;
+  --ink: #19243a;
+  --ink2: #52617a;
+  --line: #dce3ee;
+  --navy: #1e3058;
+  --blue: #3457c6;
+  --bluebg: #eaf0ff;
+  --teal: #1d6460;
+  --tealbg: #e5f3f0;
+  --pur: #594a85;
+  --purbg: #f1edfa;
+  --green: #176446;
+  --gbg: #e8f5ee;
+  --gt: #176446;
+  --wbg: #fff4dd;
+  --wt: #805216;
+  --cbg: #fdebec;
+  --ct: #a02c39;
+  --surface: #fff;
+  --soft: #f6f8fc;
+  --shadow: 0 2px 6px rgb(30 48 88 / 5%);
+}
+html, body { background: var(--bg); }
+body { font: 14px/1.5 var(--f); color: var(--ink); }
+.rail, .card, .gcard, .dashboard-stock-info { background: var(--surface); border-color: var(--line); box-shadow: var(--shadow); }
+.brand { color: var(--ink); font-size: 15px; }
+.brand span { font-size: 10px; letter-spacing: .08em; }
+.head h1 { color: var(--ink); font-size: clamp(22px, 2.6vw, 28px); font-weight: 700; letter-spacing: -.025em; }
+h2, .ch h2, .gh h2 { color: var(--ink); font-size: 16px; font-weight: 650; }
+.meta, .dashboard-foot, .ch p, .gh p { color: var(--ink2); font-size: 12px; }
+.btn, .account-menu summary { color: var(--ink); background: var(--surface); border-color: var(--line); font-size: 13px; }
+.btn:hover, .account-menu summary:hover, .mnb button:hover { background: var(--bluebg); }
+.btn.sell, .head .actions .btn.sell, .mform .btn[data-act="save"] { background: var(--blue); border-color: var(--blue); color: #fff; font-size: 13px; }
+.btn.sell:hover, .mform .btn[data-act="save"]:hover { background: #2848ac; border-color: #2848ac; }
+.btn.danger { background: var(--ct); color: #fff; border-color: var(--ct); }
+.ch, .gh { background: var(--surface); border-color: var(--line); }
+.chip { background: var(--soft); }
+.gpill { background: var(--bluebg); color: var(--navy); border-color: var(--line); }
+.dashboard-metrics thead th, .plain th, .gx th, .plain th.c1h, .plain th.c2h, .gx th.c1h, .gx th.c2h, th {
+  background: #edf1f8; color: var(--navy); font-size: 12px; font-weight: 650;
+}
+.dashboard-metrics thead th:last-child { background: #e4ebff; }
+.dashboard-metrics tbody td { font-size: 14px; font-weight: 600; }
+.dashboard-metrics tbody td:last-child { color: var(--navy); }
+.dashboard-metrics .key-metric { background: #f0f4ff; }
+.dashboard-metrics .key-metric td, .dashboard-metrics .key-metric td:last-child { color: #2545a7; font-weight: 700; }
+.plain td.c1, .gx td.c1, .plain td.c2, .gx td.c2, tfoot td, tr.det td, .prev { background: var(--soft); color: var(--ink); }
+tbody tr.cl:hover { background: var(--bluebg); }
+.dashboard-tabs button { font-size: 13px; }
+.dashboard-tabs button[aria-pressed=true], .dashboard-scopes button[aria-pressed=true] { color: #2545a7; background: var(--bluebg); border-color: #b9c9f5; }
+.dashboard-stock-info strong { color: var(--navy); font-size: 16px; }
+.al.low, .pill.low { background: var(--wbg); color: var(--wt); border-color: #f2d9a4; }
+.al.out, .pill.out, .pill.huy, .pill.diff { background: var(--cbg); color: var(--ct); border-color: #f4c7cc; }
+.pill.nhap { background: var(--tealbg); color: var(--teal); }
+.pill.xuat { background: var(--bluebg); color: var(--blue); }
+.pill.dc { background: var(--purbg); color: var(--pur); }
+.modal { background: rgb(25 36 58 / 50%); }
+.panel, .panel:has(#imf), .authbox {
+  background: var(--surface); border-color: var(--line); box-shadow: 0 16px 50px rgb(25 36 58 / 18%);
+}
+.panel h2, .authbox h2, .abrand, .abrand span { color: var(--ink); }
+.panel h2, .authbox h2 { font-size: 18px; }
+.fld, .imr .c::before { color: var(--ink2); font-size: 13px; }
+.fld input, .fld select, .fld textarea, .tools input, .tools select, .tk input, .tk select, .imr input {
+  background: var(--surface); border-color: var(--line); color: var(--ink); font-size: 14px;
+}
+.imh, .imr, .imr .ro { background: var(--soft); color: var(--ink); border-color: var(--line); }
+.imtot, .tealbox { background: var(--bluebg); color: var(--navy); border-color: #c9d5f7; }
+.imtot .big { font-size: 18px; }
+.bar { background: var(--blue); }
+:where(button, input, select, textarea, summary, a):focus-visible { outline: 2px solid #5477e5; outline-offset: 2px; }
+@media (max-width: 650px) {
+  .dashboard-metrics tbody th, .dashboard-metrics tbody td { font-size: 13px; }
+  .head h1 { font-size: 22px; }
+  .dashboard-tabs button { min-height: 38px; }
+}
+@media print { html, body { background: #fff; } }
 </style></head><body>
 <div class="app"><aside class="rail"><div class="brand">Quản lý kho<span>ĐĂNG KHOA SPORT</span></div><nav class="nav" id="nav" aria-label="Kỳ báo cáo"></nav><div id="who"></div></aside><main class="main" id="main"></main></div>
 <div class="authwrap" id="auth" hidden></div>
@@ -296,7 +407,7 @@ function renderNav(r){
     return '<option value="'+key+'"'+(key===selected?' selected':'')+'>'+pad(m)+'/'+y+'</option>';
   }).join('')+'</optgroup>').join('');
   $('#nav').innerHTML=link(current,'Tháng này')+'<select id="period-select" aria-label="Chọn tháng báo cáo">'+options+
-    '</select>'+link('tong-quan','Tổng kết lũy kế')+link('san-pham','Sản phẩm')+
+    '</select>'+link('san-pham','Sản phẩm')+
     (r.y?link(String(r.y),'Cả năm '+r.y):'');
   renderWho();
 }
@@ -314,7 +425,85 @@ function bannerHtml(){
   if(state.source==='demo')return state.conn==='online'?'<div class="banner"><p><b>Đây là dữ liệu mẫu tháng 11/2026.</b> Chọn cách bắt đầu:</p><div class="actions"><button class="btn" data-act="seed">Giữ dữ liệu mẫu để thử</button><button class="btn sell" data-act="start-real">Bắt đầu kho thật (trống)</button></div></div>':'<div class="banner"><p><b>Đang xem dữ liệu mẫu.</b> '+(state.conn==='connecting'?'Đang kết nối để lưu dữ liệu…':'Chưa kết nối được dữ liệu.')+'</p></div>';
   if(state.meta&&state.meta.mode==='sample')return'<div class="banner"><p><b>Đang dùng dữ liệu mẫu.</b> Các số chưa phải của sân bạn.</p><button class="btn" data-act="clear-sample"'+(canWrite()&&state.admin?'':' disabled')+'>Xóa dữ liệu mẫu, bắt đầu thật</button></div>';
   return state.userCan===false?'<div class="banner"><p>Bạn đang ở chế độ chỉ xem.</p></div>':''}
-function render(){const r=route();renderNav(r);$('#main').innerHTML=r.kind==='products'?productsView():r.kind==='all'?summaryView(r):periodView(r);if(r.kind!=='products'){paintX();paintJ()}}
+let dashboardTab='stock';
+let profitScope='period';
+function render(){
+  const requested=route();
+  const r=requested.kind==='all'?{...requested,kind:'year',y:+todayIso().slice(0,4),title:'Năm '+todayIso().slice(0,4),from:todayIso().slice(0,4)+'-01-01',to:todayIso().slice(0,4)+'-12-31'}:requested;
+  renderNav(r);
+  const main=$('#main');
+  if(r.kind==='products'){main.innerHTML=productsView();return}
+  main.innerHTML=periodView(r);
+  const header=$('.head',main);
+  const period=$('.kpis',main);
+  const stock=$('.gcard',main);
+  const alerts=$('.alerts',main);
+  const journal=$('#jr',main).closest('.card');
+  const periodProfit=main.lastElementChild;
+  const yearly=r.kind==='year'?periodProfit.previousElementSibling:null;
+  const summary=document.createElement('template');
+  if(state.source==='cloud')summary.innerHTML=summaryView(r);
+  const validSummary=!!summary.content.querySelector('#profit-detail');
+  const cumulative=validSummary?reportTotals(MIN,todayIso()).t:null;
+  const current=reportTotals(r.from,r.to).t;
+  const compare=document.createElement('section');
+  compare.className='dashboard-compare card';
+  const specs=[
+    ['Doanh thu','rev'],['Tiền nhập hàng','buy'],['Giá vốn hàng bán','cogs'],['Lãi theo sản phẩm đã bán','gp'],
+    ['Doanh thu − tiền nhập hàng','gap'],['Lãi đã rút','withdrawn'],['Lãi còn lại sau rút','balance']
+  ];
+  compare.innerHTML='<div class="ch"><h2>Kết quả kinh doanh</h2></div><div class="scroll"><table class="dashboard-metrics"><thead><tr><th class="l" scope="col">Chỉ số</th><th scope="col">'+esc(r.title)+'</th><th scope="col">Lũy kế đến '+dmy(todayIso())+'</th></tr></thead><tbody>'+
+    specs.map(([label,key])=>'<tr'+(key==='gp'||key==='balance'?' class="key-metric"':'')+'><th class="l" scope="row">'+label+'</th><td>'+money(current[key])+'</td><td>'+(cumulative?money(cumulative[key]):'—')+'</td></tr>').join('')+
+    '</tbody></table></div><p class="dashboard-foot">Lãi theo sản phẩm trừ giá vốn của hàng đã bán. Chênh lệch doanh thu − tiền nhập tính cả tiền nhập của hàng còn tồn.</p>';
+  period.replaceWith(compare);
+  const detail=document.createElement('section');
+  detail.className='dashboard-detail';
+  detail.innerHTML='<nav class="dashboard-tabs" aria-label="Chi tiết quản lý kho">'+
+    [['stock','Tồn kho'],['journal','Nhật ký'],['profit','Lãi theo sản phẩm'],...(validSummary?[['months','Theo tháng'],['withdrawals','Rút lãi']]:[])].map(([id,label])=>
+      '<button type="button" data-act="dashboard-tab" data-tab="'+id+'">'+label+'</button>').join('')+'</nav>';
+  if(!detail.querySelector('[data-tab="'+dashboardTab+'"]'))dashboardTab='stock';
+  main.append(detail);
+  const addPanel=(id,...nodes)=>{
+    const panel=document.createElement('div');panel.dataset.panel=id;panel.className='dashboard-panel';
+    panel.append(...nodes.filter(Boolean));detail.append(panel);return panel;
+  };
+  const stockInfo=document.createElement('div');stockInfo.className='dashboard-stock-info';
+  stockInfo.innerHTML='<div><span>Tồn đầu kỳ</span><strong>'+num(current.openQty)+'</strong><small>'+money(current.openVal)+'</small></div>'+
+    '<div><span>Tồn cuối kỳ</span><strong>'+num(current.closeQty)+'</strong><small>'+money(current.closeVal)+'</small></div>';
+  addPanel('stock',stockInfo,alerts,stock);
+  addPanel('journal',journal);
+  const profit=addPanel('profit');
+  const summaryProfit=summary.content.querySelector('#profit-detail');
+  if(validSummary){
+    const controls=document.createElement('div');controls.className='dashboard-scopes';
+    controls.innerHTML='<button class="btn sm" data-act="dashboard-scope" data-scope="period">'+esc(r.title)+'</button><button class="btn sm" data-act="dashboard-scope" data-scope="all">Lũy kế</button>';
+    profit.append(controls);
+    summaryProfit.dataset.scopePanel='all';profit.append(summaryProfit);
+  }
+  periodProfit.dataset.scopePanel='period';profit.append(periodProfit);
+  if(validSummary){
+    const sections=[...summary.content.querySelectorAll('section.card')];
+    const months=addPanel('months',...sections.filter(panel=>panel!==sections.at(-1)));
+    if(yearly)months.append(yearly);
+    const withdrawal=addPanel('withdrawals',sections.at(-1));
+    const action=summary.content.querySelector('[data-act="withdraw"]');
+    if(action)$('.ch',withdrawal).append(action);
+  }else if(yearly)yearly.hidden=true;
+  const yearLabel=$('.head > div > p',main);if(yearLabel)yearLabel.remove();
+  header.querySelector('h1').textContent='Tổng quan kho';
+  const headingMeta=$('.meta',header);
+  headingMeta.prepend(document.createTextNode(r.title+' · '));
+  layoutDashboardPanels();
+  // Read the selected period last so FIFO annotations are current in the journal.
+  compute(r.from,r.to);
+  paintX();paintJ();
+}
+function layoutDashboardPanels(){
+  document.querySelectorAll('[data-panel]').forEach(panel=>panel.hidden=panel.dataset.panel!==dashboardTab);
+  document.querySelectorAll('[data-scope-panel]').forEach(panel=>panel.hidden=panel.dataset.scopePanel!==profitScope&&!!$('#profit-detail'));
+  document.querySelectorAll('[data-act="dashboard-tab"]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.tab===dashboardTab)));
+  document.querySelectorAll('[data-act="dashboard-scope"]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.scope===profitScope)));
+}
 function kpi(l,v,s,c){return'<div class="kpi'+(c?' '+c:'')+'"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>'}
 /* ---------- Báo cáo lũy kế và phiếu rút lãi ---------- */
 function reportTotals(from,to){
@@ -697,7 +886,10 @@ document.addEventListener('click',e=>{
   document.querySelectorAll('details.mn[open]').forEach(d=>{if(!d.contains(e.target))d.open=false});
   if(e.target.id==='modal'){closeModal();return}
   const t=e.target.closest('[data-act]');if(!t||t.disabled)return;if(t.tagName==='TR'&&e.target.closest('.mc'))return;const d=t.dataset;
+  const menu=t.closest('.account-menu');if(menu)menu.open=false;
   switch(d.act){
+    case'dashboard-tab':dashboardTab=d.tab;layoutDashboardPanels();break;
+    case'dashboard-scope':profitScope=d.scope;layoutDashboardPanels();break;
     case'withdraw':openWithdrawal(d.id);break;
     case'withdraw-state':{const form=$('#withdrawal-form'),p=cloud.withdrawals.get(form.dataset.id);if(p&&(p.voided||confirm('Hủy phiếu rút lãi '+p.code+'?')))saveWithdrawal(form,true);break}
     case'profit-detail':e.preventDefault();$('#profit-detail').scrollIntoView({block:'start'});break;
@@ -727,7 +919,7 @@ document.addEventListener('input',e=>{const t=e.target,i=t.id;
   else if(tk){if(i==='tk-q')tkRes(t.value);else if(t.dataset.pk){t.checked?tk.sel.add(t.dataset.pk):tk.sel.delete(t.dataset.pk);$('#tk-sel').textContent=tk.sel.size}else if(i==='tk-date'){tkPaint();tkRes($('#tk-q').value)}else if(t.dataset.f){const it=tk.items[+t.dataset.i];it[t.dataset.f]=t.dataset.f==='unit'?t.value:t.dataset.f==='gia'?(pn(t.value)||0):+t.value;if(t.dataset.f==='unit'&&tk.type==='nhap'){it.gia=Math.round(prod(it.sp).giaNhap*mult(prod(it.sp),it.unit));tkBody()}else tkPaint()}}
   else if(ck){if(i==='ck-date')ckBody();else ckPaint()}
   else if(i&&i.indexOf('pf-')===0)pfPrev()});
-window.addEventListener('hashchange',()=>{ui.more=60;ui.open.clear();closeModal();render();window.scrollTo(0,0)});
+window.addEventListener('hashchange',()=>{dashboardTab='stock';profitScope='period';ui.more=60;ui.open.clear();closeModal();render();window.scrollTo(0,0)});
 
 /* ---------- Supabase: đăng nhập, quyền, dữ liệu ---------- */
 const CONFIGURED=/^https:\/\//.test(SUPABASE_URL)&&!/YOUR-/.test(SUPABASE_URL+SUPABASE_PUBLISHABLE_KEY);
@@ -779,8 +971,13 @@ async function startSession(session){
   dbh.collection('days').onSnapshot(s=>{const mm=new Map();s.docs.forEach(d=>{const x=d.data();mm.set(d.id,Array.isArray(x.lines)?x.lines:[])});cloud.days=mm;cloud.got.d=true;apply()},fail);
   dbh.doc('meta/app').onSnapshot(s=>{cloud.meta=s.exists?s.data():undefined;cloud.withdrawals=new Map(s.withdrawals.map(p=>[p.id,p]));cloud.got.m=true;apply()},fail);
   pollT=setInterval(()=>['products','days','meta'].forEach(refetch),45000)}
-function renderWho(){const w=$('#who');if(!w)return;if(!state.me){w.innerHTML='';return}
-  w.innerHTML='<div class="who"><div><b>'+esc(state.uname)+'</b><small>'+(state.admin?'Quản trị viên':'Nhân viên')+'</small></div><button class="btn sm" data-act="logout">Đăng xuất</button>'+(state.admin?'<button class="btn sm" data-act="members">Quản lý thành viên</button><button class="btn sm" data-act="export">Xuất dữ liệu</button><button class="btn sm" data-act="restore">Nhập dữ liệu</button>':'')+'</div>'}
+function renderWho(){
+  const w=$('#who');
+  if(!state.me){w.innerHTML='';return}
+  w.innerHTML='<details class="mn account-menu"><summary>'+esc(state.uname)+' ▾</summary><div class="mnb"><p>'+ (state.admin?'Quản trị viên':'Nhân viên')+'</p>'+
+    (state.admin?'<button data-act="members">Quản lý thành viên</button><button data-act="export">Xuất dữ liệu</button><button data-act="restore">Nhập dữ liệu</button>':'')+
+    '<button data-act="logout">Đăng xuất</button></div></details>';
+}
 /* --- Quản lý thành viên (quản trị viên) --- */
 let memberList=[];
 function memberFields(member){
