@@ -300,6 +300,68 @@ tbody tr.cl:hover { background: var(--bluebg); }
   .dashboard-tabs button { min-height: 38px; }
 }
 @media print { html, body { background: #fff; } }
+</style>
+<style id="sidebar-tree-emphasis">
+/* ===== Thanh trái dạng thư mục: Năm 2026 (T11-12), 2027–2033 (T1–12) ===== */
+.app{display:grid!important;grid-template-columns:240px minmax(0,1fr);gap:20px;max-width:1500px;align-items:start}
+.rail{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto;display:block;padding:14px 12px;margin:0}
+.rail .brand{padding:2px 6px 12px;margin-bottom:10px;border-bottom:1px solid #c9d5f7;font-weight:800;color:#1e3058}
+.rail .brand span{color:#3457c6;font-weight:700}
+.rail .nav{display:flex;flex-direction:column;align-items:stretch;gap:5px}
+.rail .nav a{display:block;padding:8px 11px;border-radius:8px;color:#2545a7;font-weight:600;font-size:13.5px;text-decoration:none}
+.rail .nav a:hover{background:#dbe5ff}
+.rail .nav a.top{background:#e4ebff;color:#2545a7;font-weight:750}
+.rail .nav a.on{background:#3457c6;color:#fff;font-weight:750}
+.rail .navh{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#52617a;padding:10px 6px 2px}
+.rail details.yr{border:1px solid #c9d5f7;border-radius:10px;overflow:hidden;background:#fff;padding-bottom:0}
+.rail details.yr>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 11px;background:linear-gradient(90deg,#dfe8ff,#eef3ff);color:#1e3058;font-weight:800;font-size:14px}
+.rail details.yr>summary::-webkit-details-marker{display:none}
+.rail details.yr>summary span::before{content:"▸";display:inline-block;margin-right:7px;transition:transform .15s}
+.rail details.yr[open]>summary span::before{transform:rotate(90deg)}
+.rail details.yr[open]>summary{background:#1e3058;color:#fff}
+.rail details.yr>summary em{font-style:normal;font-size:11px;font-weight:600;opacity:.75}
+.rail details.yr>a{margin:3px 6px}
+.rail details.yr>a:last-child{margin-bottom:7px}
+.rail details.yr>a.all{background:#f1f5ff;font-weight:700}
+.rail #who{margin:12px 0 0;padding-top:10px;border-top:1px solid #c9d5f7}
+.rail #who details.mn,.rail #who summary{display:block}
+.rail #who .mnb{position:static;box-shadow:none;margin-top:6px;min-width:0}
+@media(max-width:860px){.app{display:block!important}.rail{position:static;max-height:none;margin-bottom:14px}.rail .nav{max-height:55vh;overflow:auto}}
+@media print{.rail{display:none}}
+
+/* ===== Nút Rút lãi cạnh Kiểm kho ===== */
+.btn.wd{background:#fff4dd;color:#7a4a00;border-color:#f0cf8f;font-weight:700}
+.btn.wd:hover{background:#ffe9b8}
+
+/* ===== Tiêu đề & tab nhỏ nổi bật (chữ + nền) ===== */
+.head{background:linear-gradient(90deg,#e4ebff,#f3f6ff)!important;border:1px solid #c9d5f7!important;border-left:6px solid #3457c6!important;border-radius:12px;padding:14px 18px!important}
+.head h1{color:#2545a7!important;font-weight:800!important}
+.head .meta{color:#3b4d78}
+.ch,.gh{background:linear-gradient(90deg,#e4ebff,#f4f7ff)!important;border-bottom:1px solid #c9d5f7!important;border-radius:12px 12px 0 0}
+.ch h2,.gh h2,.card>h2{color:#2545a7!important;font-weight:800!important}
+th{background:#d9e4ff!important;color:#1e3058!important;font-weight:750!important}
+.dashboard-tabs button,.dashboard-scopes button,.seg button{background:#e4ebff!important;color:#2545a7!important;border:1px solid #b9c9f5!important;font-weight:700!important;border-radius:8px;cursor:pointer}
+.dashboard-tabs button:hover,.dashboard-scopes button:hover,.seg button:hover{background:#d3dfff!important}
+.dashboard-tabs button[aria-pressed=true],.dashboard-scopes button[aria-pressed=true],.seg button[aria-pressed=true]{background:#3457c6!important;color:#fff!important;border-color:#3457c6!important}
+
+/* ===== Bảng kết quả kinh doanh theo tháng ===== */
+.bizch{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.bizctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.bizctl label{font-weight:700;color:#1e3058;font-size:13px;display:flex;align-items:center;gap:6px}
+.bizctl select{padding:7px 10px;border:1px solid #b9c9f5;border-radius:8px;background:#fff;color:#1e3058;font-weight:700}
+.seg{display:inline-flex;gap:4px}.seg button{padding:7px 12px;font-size:13px}
+.biz{width:100%;border-collapse:collapse}
+.biz thead th{background:#1e3058!important;color:#fff!important;text-align:right;white-space:normal;font-size:12.5px;padding:10px 12px;vertical-align:bottom}
+.biz thead th.l{text-align:left}
+.biz tbody th.l{background:#fff;text-align:left;white-space:nowrap;position:sticky;left:0;font-weight:700;color:#2545a7}
+.biz tbody th.l a{color:#2545a7;text-decoration:none}
+.biz td{text-align:right;white-space:nowrap}
+.biz td.key{background:#f0f4ff;color:#2545a7;font-weight:750}
+.biz tr.cur th.l,.biz tr.cur td{background:#fff4c7!important}
+.biz tr.fut{opacity:.5}.biz td.na{color:#7a8599;font-weight:500}
+.biz tfoot th.l{background:#d9e4ff!important;position:sticky;left:0}
+.biz tfoot td{background:#e4ebff;color:#1e3058;font-weight:800;border-top:2px solid #3457c6}
+
 </style></head><body>
 <div class="app"><aside class="rail"><div class="brand">Quản lý kho<span>ĐĂNG KHOA SPORT</span></div><nav class="nav" id="nav" aria-label="Kỳ báo cáo"></nav><div id="who"></div></aside><main class="main" id="main"></main></div>
 <div class="authwrap" id="auth" hidden></div>
@@ -324,7 +386,7 @@ const vietnamDate=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Ho_Chi_Minh',y
 const todayIso=()=>vietnamDate.formatToParts(new Date()).filter(part=>part.type!=='literal').map(part=>part.value).join('-');
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct=(a,b)=>b>0?(a/b*100).toFixed(1).replace('.',',')+'%':'—';
-const monthsOf=()=>[1,2,3,4,5,6,7,8,9,10,11,12];
+const monthsOf=y=>+y===2026?[11,12]:[1,2,3,4,5,6,7,8,9,10,11,12];
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 const PFX={nhap:'PN',xuat:'PB',dc:'KK'},LOAI={nhap:'Nhập hàng',xuat:'Bán hàng',dc:'Kiểm kho'};
 const REASONS=['Hư hỏng','Dùng nội bộ','Tặng khách','Nhập nhầm','Khác'];
@@ -399,18 +461,20 @@ function route(){const h=(location.hash||'').replace(/^#/,'');
   m=/^(\d{4})$/.exec(h);if(!h){const key=todayIso().slice(0,7),[y,mo]=key.split('-').map(Number);if(YEARS.includes(y))return{kind:'month',key,y,m:mo,title:'Tháng '+mo+'/'+y,from:key+'-01',to:iso(y,mo,dim(y,mo))}}
   const y=m&&YEARS.includes(+m[1])?+m[1]:2026;
   return{kind:'year',key:String(y),y,title:'Năm '+y,from:y+'-01-01',to:y+'-12-31'}}
+const navOpen=new Set([2026]);
 function renderNav(r){
-  const link=(key,label)=>'<a href="#'+key+'"'+(r.key===key?' class="on" aria-current="page"':'')+'>'+label+'</a>';
-  const current=todayIso().slice(0,7),selected=r.kind==='month'?r.key:current;
-  const options=YEARS.map(y=>'<optgroup label="Năm '+y+'">'+monthsOf(y).map(m=>{
-    const key=y+'-'+pad(m);
-    return '<option value="'+key+'"'+(key===selected?' selected':'')+'>'+pad(m)+'/'+y+'</option>';
-  }).join('')+'</optgroup>').join('');
-  $('#nav').innerHTML=link(current,'Tháng này')+'<select id="period-select" aria-label="Chọn tháng báo cáo">'+options+
-    '</select>'+link('san-pham','Sản phẩm')+
-    (r.y?link(String(r.y),'Cả năm '+r.y):'');
+  const current=todayIso().slice(0,7);
+  if(r.y)navOpen.add(r.y);
+  const a=(key,label,extra)=>'<a href="#'+key+'" class="'+(extra||'')+(r.key===key?' on':'')+'"'+(r.key===key?' aria-current="page"':'')+'>'+label+'</a>';
+  let nav=a(current,'● Tháng này','top')+a('san-pham','▦ Sản phẩm','top')+'<div class="navh">Thư mục thời gian</div>';
+  YEARS.forEach(y=>{
+    nav+='<details class="yr" data-y="'+y+'"'+(navOpen.has(y)?' open':'')+'><summary><span>Năm '+y+'</span><em>'+monthsOf(y).length+' tháng</em></summary>'+
+      a(String(y),'Cả năm '+y,'all')+monthsOf(y).map(m=>a(y+'-'+pad(m),'Tháng '+pad(m),'mo')).join('')+'</details>';
+  });
+  $('#nav').innerHTML=nav;
   renderWho();
 }
+$('#nav').addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.y){d.open?navOpen.add(+d.dataset.y):navOpen.delete(+d.dataset.y)}},true);
 function monthLinks(r){
   if(r.kind!=='month')return '';
   return [-1,1].map(delta=>{
@@ -452,9 +516,7 @@ function render(){
     ['Doanh thu','rev'],['Tiền nhập hàng','buy'],['Giá vốn hàng bán','cogs'],['Lãi theo sản phẩm đã bán','gp'],
     ['Doanh thu − tiền nhập hàng','gap'],['Lãi đã rút','withdrawn'],['Lãi còn lại sau rút','balance']
   ];
-  compare.innerHTML='<div class="ch"><h2>Kết quả kinh doanh</h2></div><div class="scroll"><table class="dashboard-metrics"><thead><tr><th class="l" scope="col">Chỉ số</th><th scope="col">'+esc(r.title)+'</th><th scope="col">Lũy kế đến '+dmy(todayIso())+'</th></tr></thead><tbody>'+
-    specs.map(([label,key])=>'<tr'+(key==='gp'||key==='balance'?' class="key-metric"':'')+'><th class="l" scope="row">'+label+'</th><td>'+money(current[key])+'</td><td>'+(cumulative?money(cumulative[key]):'—')+'</td></tr>').join('')+
-    '</tbody></table></div><p class="dashboard-foot">Lãi theo sản phẩm trừ giá vốn của hàng đã bán. Chênh lệch doanh thu − tiền nhập tính cả tiền nhập của hàng còn tồn.</p>';
+  bizR=r;compare.innerHTML=bizHtml();
   period.replaceWith(compare);
   const detail=document.createElement('section');
   detail.className='dashboard-detail';
@@ -486,8 +548,6 @@ function render(){
     const months=addPanel('months',...sections.filter(panel=>panel!==sections.at(-1)));
     if(yearly)months.append(yearly);
     const withdrawal=addPanel('withdrawals',sections.at(-1));
-    const action=summary.content.querySelector('[data-act="withdraw"]');
-    if(action)$('.ch',withdrawal).append(action);
   }else if(yearly)yearly.hidden=true;
   const yearLabel=$('.head > div > p',main);if(yearLabel)yearLabel.remove();
   header.querySelector('h1').textContent='Tổng quan kho';
@@ -498,6 +558,41 @@ function render(){
   compute(r.from,r.to);
   paintX();paintJ();
 }
+
+/* ---------- Bảng kết quả kinh doanh theo tháng (chỉ số theo cột, tháng theo hàng) ---------- */
+let bizYear=null,bizMode='month',bizR=null;
+const BIZ=[['Doanh thu','rev'],['Tiền nhập hàng','buy'],['Giá vốn hàng bán','cogs'],['Lãi theo sản phẩm đã bán','gp'],['Doanh thu − tiền nhập hàng','gap'],['Lãi đã rút','withdrawn'],['Lãi còn lại sau rút','balance']];
+function bizTableHtml(){
+  const r=bizR,today=todayIso(),ys=bizYear==='all'?YEARS:[+bizYear],cum=bizMode==='cum';
+  const tot={};BIZ.forEach(([,k])=>tot[k]=0);let body='';
+  ys.forEach(y=>monthsOf(y).forEach(m=>{
+    const from=iso(y,m,1),to=iso(y,m,dim(y,m)),key=y+'-'+pad(m),future=from>today,cls=[];
+    if(r&&r.key===key)cls.push('cur');if(future)cls.push('fut');
+    let cells;
+    if(future)cells=BIZ.map(()=>'<td class="na">—</td>').join('');
+    else{const t=reportTotals(cum?MIN:from,to).t;BIZ.forEach(([,k])=>tot[k]+=t[k]);
+      cells=BIZ.map(([,k])=>'<td'+(k==='gp'||k==='balance'?' class="key"':'')+'>'+money(t[k])+'</td>').join('')}
+    body+='<tr'+(cls.length?' class="'+cls.join(' ')+'"':'')+'><th class="l" scope="row"><a href="#'+key+'">'+pad(m)+'/'+y+'</a></th>'+cells+'</tr>';
+  }));
+  const foot=cum?'':'<tfoot><tr><th class="l" scope="row">Tổng cộng</th>'+BIZ.map(([,k])=>'<td>'+money(tot[k])+'</td>').join('')+'</tr></tfoot>';
+  return '<table class="dashboard-metrics biz"><thead><tr><th class="l" scope="col">Tháng</th>'+BIZ.map(([l])=>'<th scope="col">'+l+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody>'+foot+'</table>';
+}
+function bizHtml(){
+  if(bizYear===null)bizYear=String(bizR&&bizR.y||todayIso().slice(0,4));
+  const opts='<option value="all"'+(bizYear==='all'?' selected':'')+'>Tất cả năm</option>'+YEARS.map(y=>'<option value="'+y+'"'+(String(y)===bizYear?' selected':'')+'>Năm '+y+'</option>').join('');
+  return '<div class="ch bizch"><h2>Kết quả kinh doanh</h2><div class="bizctl"><label>Lọc năm <select id="biz-year" aria-label="Lọc theo năm">'+opts+'</select></label>'+
+    '<div class="seg" role="group" aria-label="Cách hiển thị"><button type="button" data-biz="month" aria-pressed="'+(bizMode==='month')+'">Theo từng tháng</button><button type="button" data-biz="cum" aria-pressed="'+(bizMode==='cum')+'">Cộng dồn đến cuối tháng</button></div></div></div>'+
+    '<div class="scroll" id="biz-body">'+bizTableHtml()+'</div>'+
+    '<p class="dashboard-foot">Mỗi hàng là một tháng, mỗi cột là một chỉ số. Lãi theo sản phẩm trừ giá vốn của hàng đã bán. Chênh lệch doanh thu − tiền nhập tính cả tiền nhập của hàng còn tồn. Tháng chưa đến hiển thị “—”.</p>';
+}
+function paintBiz(){
+  const box=$('#biz-body');if(!box||!bizR)return;
+  box.innerHTML=bizTableHtml();
+  document.querySelectorAll('[data-biz]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.biz===bizMode)));
+  compute(bizR.from,bizR.to);
+}
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='biz-year'){bizYear=e.target.value;paintBiz()}});
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-biz]');if(b){bizMode=b.dataset.biz;paintBiz()}});
 function layoutDashboardPanels(){
   document.querySelectorAll('[data-panel]').forEach(panel=>panel.hidden=panel.dataset.panel!==dashboardTab);
   document.querySelectorAll('[data-scope-panel]').forEach(panel=>panel.hidden=panel.dataset.scopePanel!==profitScope&&!!$('#profit-detail'));
@@ -614,7 +709,7 @@ function periodView(r){
   V={r,c};
   const nLow=c.rows.filter(x=>stat(x.close,x.p.tonToiThieu||0)==='low').length,nOut=c.rows.filter(x=>stat(x.close,x.p.tonToiThieu||0)==='out').length;
   let h='<header class="head"><div>'+(r.kind==='month'?'<p style="font-size:12.5px;color:var(--ink2)">Năm '+r.y+' ›</p>':'')+'<h1>'+r.title+'</h1><div class="meta"><span>'+dmy(r.from)+' – '+dmy(r.to)+'</span>'+chipHtml()+'</div><div class="meta">'+monthLinks(r)+'</div></div>'+
-   '<div class="actions"><button class="btn sell" data-act="tk" data-type="xuat"'+dis+'>↑ Bán hàng</button><button class="btn in" data-act="tk" data-type="nhap"'+dis+'>↓ Nhập hàng</button><button class="btn cnt" data-act="cnt"'+dis+'>✓ Kiểm kho</button></div></header>'+bannerHtml();
+   '<div class="actions"><button class="btn sell" data-act="tk" data-type="xuat"'+dis+'>↑ Bán hàng</button><button class="btn in" data-act="tk" data-type="nhap"'+dis+'>↓ Nhập hàng</button><button class="btn cnt" data-act="cnt"'+dis+'>✓ Kiểm kho</button>'+(state.admin&&canWrite()?'<button class="btn wd" data-act="withdraw">↗ Rút lãi</button>':'')+'</div></header>'+bannerHtml();
   h+='<section class="alerts" aria-label="Cảnh báo tồn kho"><button class="al low'+(ui.st==='low'?' on':'')+'" data-act="st" data-v="low"><span>! Sắp hết</span><b>'+nLow+'</b><small>mặt hàng · bấm để lọc</small></button><button class="al out'+(ui.st==='out'?' on':'')+'" data-act="st" data-v="out"><span>× Hết hàng</span><b>'+nOut+'</b><small>mặt hàng · bấm để lọc</small></button>'+(ui.st?'<button class="btn" data-act="st" data-v="">Bỏ lọc</button>':'')+'</section>';
   h+='<section class="kpis">'+kpi('Tồn kho đầu kỳ',num(t.openQty)+' sản phẩm','Giá trị: '+money(t.openVal),'k1')+kpi('Doanh thu',money(t.rev),num(t.xuat)+' sản phẩm bán ra','rev')+kpi('Tiền nhập hàng',money(t.buy),'Tổng phiếu nhập trong kỳ')+kpi('Giá vốn hàng bán',money(t.cogs),'Theo giá nhập từng đợt (nhập trước xuất trước)','k3')+kpi('Lãi gộp',money(t.gp),'Biên lãi gộp '+pct(t.gp,t.rev),'gp')+kpi('Tồn kho cuối kỳ',num(t.closeQty)+' sản phẩm','Giá trị: '+money(t.closeVal)+' · Chuyển sang kỳ sau','k4')+'</section>';
   h+='<section class="card gcard"><div class="gh"><div><h2>Bảng xuất nhập tồn</h2><p>'+r.title+' · '+dmy(r.from)+' – '+dmy(r.to)+'</p></div><span class="gpill">Tồn cuối kỳ này = tồn đầu kỳ sau</span></div><div class="tools" style="padding-top:12px"><input id="xq" type="search" placeholder="Tìm theo tên…" value="'+esc(ui.q)+'"><select id="xs"><option value="name"'+(ui.sort==='name'?' selected':'')+'>Sắp xếp theo tên</option><option value="low"'+(ui.sort==='low'?' selected':'')+'>Tồn thấp trước</option></select></div><div id="xnt"></div></section>';
